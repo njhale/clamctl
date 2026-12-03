@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 80 80" width="1024" height="1024">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2ec4c9"/>
+      <stop offset="1" stop-color="#1b6f9e"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb199"/>
+      <stop offset="1" stop-color="#ff6f61"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#sea)"/>
+  <path d="M32 50 L9 31 A23 23 0 0 1 55 31 Z" fill="url(#shell)" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+  <g stroke="#fff" stroke-width="1.8" stroke-linecap="round" opacity="0.9">
+    <line x1="32" y1="50" x2="13.8" y2="20.5"/>
+    <line x1="32" y1="50" x2="21.5" y2="13"/>
+    <line x1="32" y1="50" x2="32" y2="10"/>
+    <line x1="32" y1="50" x2="42.5" y2="13"/>
+    <line x1="32" y1="50" x2="50.2" y2="20.5"/>
+  </g>
+  <rect x="24" y="48" width="16" height="7" rx="3" fill="#fff"/>
+</svg>
